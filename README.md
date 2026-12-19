@@ -51,6 +51,20 @@ The visualizations include:
 - Stress Level vs Anxiety Level
 - Correlation Heatmap
 
+Key Findings
+
+During my analysis, I observed a few interesting patterns in the Teen Mental Health dataset.
+
+1. Social Media Usage and Sleep: The average daily social media usage was around 4.54 hours, while the average sleep duration was around 6.45 hours. I also checked the relationship between these two variables. The correlation was -0.009, which shows almost no linear relationship in this dataset.
+
+2. Stress and Anxiety: The average stress level was 5.45, and the average anxiety level was 5.64. These values helped me understand the overall stress and anxiety levels recorded in the dataset.
+
+3. Depression Label Distribution: I noticed that most records belonged to label 0, while only a small number belonged to label 1. This shows that the dataset has an imbalance in its depression labels.
+
+4. Social Media Platforms: Instagram had the highest number of users compared to TikTok and the use of both platforms.
+
+5. Sleep and Depression Labels: When comparing the average sleep hours, I found that records with label 1 had lower average sleep hours than records with label 0.
+
 All generated visualization images are stored in the "Visualization" folder.
 
 Key Findings
